@@ -1,0 +1,155 @@
+
+/* =========================================
+   MFI FLOATING WHATSAPP BUTTON
+========================================= */
+
+.MFI-whatsapp-button {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 9998;
+
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  min-height: 65px;
+  padding: 9px 19px 9px 10px;
+
+  color: #ffffff;
+  background: #102b40;
+
+  border: 1px solid rgba(201, 166, 107, 0.5);
+  border-radius: 50px;
+
+  box-shadow: 0 12px 35px rgba(16, 43, 64, 0.24);
+
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+
+  transition:
+    background 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.MFI-whatsapp-button:hover {
+  background: #16435d;
+  box-shadow: 0 16px 40px rgba(16, 43, 64, 0.32);
+}
+
+/* ICON */
+
+.MFI-whatsapp-icon {
+  width: 45px;
+  height: 45px;
+
+  display: grid;
+  place-items: center;
+
+  color: #ffffff;
+  background: #25d366;
+  border-radius: 50%;
+}
+
+/* TEXT */
+
+.MFI-whatsapp-label {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+.MFI-whatsapp-label span {
+  color: #c9a66b;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.MFI-whatsapp-label strong {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ARROW */
+
+.MFI-whatsapp-arrow {
+  color: #c9a66b;
+  transition: transform 0.3s ease;
+}
+
+.MFI-whatsapp-button:hover .MFI-whatsapp-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* PULSE */
+
+.MFI-whatsapp-pulse {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+
+  width: 45px;
+  height: 45px;
+
+  border: 1px solid rgba(37, 211, 102, 0.65);
+  border-radius: 50%;
+
+  pointer-events: none;
+  animation: MFIWhatsappPulse 2.2s infinite;
+}
+
+@keyframes MFIWhatsappPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .MFI-whatsapp-button {
+    right: 17px;
+    bottom: 18px;
+    min-height: 57px;
+    padding: 7px 15px 7px 8px;
+    gap: 10px;
+  }
+
+  .MFI-whatsapp-icon {
+    width: 41px;
+    height: 41px;
+  }
+
+  .MFI-whatsapp-pulse {
+    top: 8px;
+    left: 8px;
+    width: 41px;
+    height: 41px;
+  }
+
+  .MFI-whatsapp-label strong {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 380px) {
+  .MFI-whatsapp-button {
+    right: 12px;
+    bottom: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .MFI-whatsapp-pulse {
+    animation: none;
+  }
+}
