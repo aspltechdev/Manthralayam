@@ -1,8 +1,11 @@
 
 /* =========================================
-   MFI FURNISHING & INTERIORS
+   MTI FURNISHING & INTERIORS
    PREMIUM RESPONSIVE HEADER
+   Typography: Plus Jakarta Sans + DM Sans
 ========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
 
 .MFI-header {
   --MFI-navy: #102b40;
@@ -12,23 +15,24 @@
   position: fixed;
   top: 0;
   left: 0;
-  z-index: 1000;
+  z-index: 9999;
   width: 100%;
-  padding: 24px 5%;
+  padding: 22px 5%;
   background: transparent;
-  border-bottom: 1px solid rgba(255,255,255,0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
   transition:
     background 0.45s ease,
     padding 0.45s ease,
     box-shadow 0.45s ease,
     border-color 0.45s ease;
+  font-family: 'DM Sans', sans-serif;
 }
 
 .MFI-header.scrolled {
-  padding: 13px 5%;
-  background: rgba(255,255,255,0.96);
-  border-bottom-color: rgba(16,43,64,0.08);
-  box-shadow: 0 8px 35px rgba(16,43,64,0.08);
+  padding: 12px 5%;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom-color: rgba(16, 43, 64, 0.08);
+  box-shadow: 0 8px 35px rgba(16, 43, 64, 0.08);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
 }
@@ -51,8 +55,8 @@
 }
 
 .MFI-logo img {
-  width: 175px;
-  height: 65px;
+  width: 165px;
+  height: 62px;
   object-fit: contain;
   transition: transform 0.4s ease;
 }
@@ -67,17 +71,19 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(20px, 2.5vw, 38px);
+  gap: clamp(18px, 2.3vw, 36px);
 }
 
 .MFI-nav-link {
   position: relative;
   padding: 10px 0;
   color: white;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.7px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
   text-transform: uppercase;
+  text-decoration: none;
   transition: color 0.3s ease;
 }
 
@@ -108,7 +114,7 @@
 .MFI-header-actions {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 14px;
 }
 
 .MFI-phone {
@@ -117,14 +123,14 @@
   display: grid;
   place-items: center;
   color: white;
-  border: 1px solid rgba(255,255,255,0.5);
+  border: 1px solid rgba(255, 255, 255, 0.5);
   border-radius: 50%;
   transition: all 0.3s ease;
 }
 
 .MFI-header.scrolled .MFI-phone {
   color: var(--MFI-navy);
-  border-color: rgba(16,43,64,0.2);
+  border-color: rgba(16, 43, 64, 0.2);
 }
 
 .MFI-phone:hover {
@@ -137,8 +143,8 @@
 /* ENQUIRY BUTTON */
 
 .MFI-enquiry-btn {
-  min-height: 48px;
-  padding: 0 22px;
+  min-height: 46px;
+  padding: 0 23px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -147,6 +153,7 @@
   background: var(--MFI-gold);
   border: 1px solid var(--MFI-gold);
   cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
@@ -158,7 +165,7 @@
   color: white;
   background: transparent;
   border-color: white;
-  transform: translateY(-3px);
+  transform: translateY(-2px);
 }
 
 .MFI-header.scrolled .MFI-enquiry-btn:hover {
@@ -179,6 +186,12 @@
   background: var(--MFI-gold);
   border: none;
   cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.MFI-mobile-toggle:hover {
+  background: var(--MFI-navy);
+  color: white;
 }
 
 /* MOBILE MENU */
@@ -191,7 +204,7 @@
   width: 100%;
   overflow: hidden;
   background: #ffffff;
-  box-shadow: 0 25px 45px rgba(0,0,0,0.12);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.12);
 }
 
 .MFI-mobile-menu nav {
@@ -199,15 +212,17 @@
 }
 
 .MFI-mobile-menu nav > a {
-  min-height: 65px;
+  min-height: 62px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 15px;
   color: var(--MFI-navy);
   border-bottom: 1px solid #ece8e0;
-  font-size: 15px;
-  font-weight: 600;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
   transition: color 0.3s ease, padding 0.3s ease;
 }
 
@@ -219,7 +234,9 @@
 .MFI-mobile-menu nav > a span {
   margin-right: auto;
   color: var(--MFI-gold);
+  font-family: 'DM Sans', sans-serif;
   font-size: 10px;
+  font-weight: 700;
   letter-spacing: 1px;
 }
 
@@ -241,7 +258,8 @@
   background: var(--MFI-navy);
   border: none;
   cursor: pointer;
-  font-size: 12px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -249,7 +267,7 @@
 }
 
 .MFI-mobile-enquiry:hover {
-  background: #c9a66b;
+  background: var(--MFI-gold);
 }
 
 /* TABLET */
@@ -260,23 +278,25 @@
   }
 
   .MFI-header-container {
-    gap: 20px;
+    gap: 18px;
   }
 
   .MFI-navigation {
-    gap: 18px;
+    gap: 16px;
   }
 
   .MFI-nav-link {
     font-size: 10px;
+    letter-spacing: 0.6px;
   }
 
   .MFI-logo img {
-    width: 145px;
+    width: 140px;
   }
 
   .MFI-enquiry-btn {
     padding: 0 15px;
+    font-size: 10px;
   }
 }
 
@@ -285,15 +305,20 @@
 @media (max-width: 768px) {
   .MFI-header,
   .MFI-header.scrolled {
-    padding: 12px 5%;
-    background: rgba(255,255,255,0.97);
-    border-bottom: 1px solid rgba(16,43,64,0.08);
+    padding: 11px 5%;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid rgba(16, 43, 64, 0.08);
     backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .MFI-header-container {
+    gap: 12px;
   }
 
   .MFI-logo img {
-    width: 135px;
-    height: 52px;
+    width: 130px;
+    height: 50px;
   }
 
   .MFI-navigation {
@@ -302,14 +327,14 @@
 
   .MFI-header-actions {
     margin-left: auto;
-    gap: 10px;
+    gap: 9px;
   }
 
   .MFI-phone {
     width: 39px;
     height: 39px;
     color: var(--MFI-navy);
-    border-color: rgba(16,43,64,0.2);
+    border-color: rgba(16, 43, 64, 0.2);
   }
 
   .MFI-enquiry-btn {
@@ -330,16 +355,21 @@
 
 @media (max-width: 380px) {
   .MFI-logo img {
-    width: 115px;
+    width: 112px;
   }
 
   .MFI-header-container {
-    gap: 10px;
+    gap: 9px;
   }
 
   .MFI-mobile-toggle {
     width: 40px;
     height: 40px;
+  }
+
+  .MFI-phone {
+    width: 37px;
+    height: 37px;
   }
 }
 
@@ -358,33 +388,4 @@
     animation-duration: 0.01ms !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-.MFI-header {
-  position: fixed !important;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 9999;
-  padding: 20px 5% !important;
-  background: #102b40 !important;
-}
-
-.MFI-navigation {
-  display: flex !important;
-}
-
-.MFI-nav-link {
-  color: white !important;
-}
-
-.MFI-logo img {
-  width: 160px;
-  height: 60px;
-  object-fit: contain;
-}
-
-.MFI-enquiry-btn {
-  background: #c9a66b !important;
-  color: #102b40 !important;
 }
