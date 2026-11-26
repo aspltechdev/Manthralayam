@@ -1,0 +1,390 @@
+
+/* =========================================
+   MFI FURNISHING & INTERIORS
+   PREMIUM RESPONSIVE HEADER
+========================================= */
+
+.MFI-header {
+  --MFI-navy: #102b40;
+  --MFI-gold: #c9a66b;
+  --MFI-white: #ffffff;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  width: 100%;
+  padding: 24px 5%;
+  background: transparent;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+  transition:
+    background 0.45s ease,
+    padding 0.45s ease,
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+}
+
+.MFI-header.scrolled {
+  padding: 13px 5%;
+  background: rgba(255,255,255,0.96);
+  border-bottom-color: rgba(16,43,64,0.08);
+  box-shadow: 0 8px 35px rgba(16,43,64,0.08);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.MFI-header-container {
+  max-width: 1500px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+}
+
+/* LOGO */
+
+.MFI-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.MFI-logo img {
+  width: 175px;
+  height: 65px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.MFI-logo:hover img {
+  transform: scale(1.04);
+}
+
+/* NAVIGATION */
+
+.MFI-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(20px, 2.5vw, 38px);
+}
+
+.MFI-nav-link {
+  position: relative;
+  padding: 10px 0;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+.MFI-header.scrolled .MFI-nav-link {
+  color: var(--MFI-navy);
+}
+
+.MFI-nav-link:hover {
+  color: var(--MFI-gold);
+}
+
+.nav-underline {
+  position: absolute;
+  left: 0;
+  bottom: 3px;
+  width: 0;
+  height: 1.5px;
+  background: var(--MFI-gold);
+  transition: width 0.35s ease;
+}
+
+.MFI-nav-link:hover .nav-underline {
+  width: 100%;
+}
+
+/* HEADER ACTIONS */
+
+.MFI-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.MFI-phone {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.5);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.MFI-header.scrolled .MFI-phone {
+  color: var(--MFI-navy);
+  border-color: rgba(16,43,64,0.2);
+}
+
+.MFI-phone:hover {
+  color: var(--MFI-navy);
+  background: var(--MFI-gold);
+  border-color: var(--MFI-gold);
+  transform: rotate(-10deg);
+}
+
+/* ENQUIRY BUTTON */
+
+.MFI-enquiry-btn {
+  min-height: 48px;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--MFI-navy);
+  background: var(--MFI-gold);
+  border: 1px solid var(--MFI-gold);
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: all 0.35s ease;
+}
+
+.MFI-enquiry-btn:hover {
+  color: white;
+  background: transparent;
+  border-color: white;
+  transform: translateY(-3px);
+}
+
+.MFI-header.scrolled .MFI-enquiry-btn:hover {
+  color: white;
+  background: var(--MFI-navy);
+  border-color: var(--MFI-navy);
+}
+
+/* MOBILE TOGGLE */
+
+.MFI-mobile-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  color: var(--MFI-navy);
+  background: var(--MFI-gold);
+  border: none;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+
+.MFI-mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 25px 45px rgba(0,0,0,0.12);
+}
+
+.MFI-mobile-menu nav {
+  padding: 15px 6% 30px;
+}
+
+.MFI-mobile-menu nav > a {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  color: var(--MFI-navy);
+  border-bottom: 1px solid #ece8e0;
+  font-size: 15px;
+  font-weight: 600;
+  transition: color 0.3s ease, padding 0.3s ease;
+}
+
+.MFI-mobile-menu nav > a:hover {
+  padding-left: 10px;
+  color: var(--MFI-gold);
+}
+
+.MFI-mobile-menu nav > a span {
+  margin-right: auto;
+  color: var(--MFI-gold);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.MFI-mobile-menu nav > a svg {
+  flex-shrink: 0;
+}
+
+/* MOBILE ENQUIRY */
+
+.MFI-mobile-enquiry {
+  width: 100%;
+  min-height: 55px;
+  margin-top: 25px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  background: var(--MFI-navy);
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background 0.3s ease;
+}
+
+.MFI-mobile-enquiry:hover {
+  background: #c9a66b;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .MFI-header {
+    padding: 18px 4%;
+  }
+
+  .MFI-header-container {
+    gap: 20px;
+  }
+
+  .MFI-navigation {
+    gap: 18px;
+  }
+
+  .MFI-nav-link {
+    font-size: 10px;
+  }
+
+  .MFI-logo img {
+    width: 145px;
+  }
+
+  .MFI-enquiry-btn {
+    padding: 0 15px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+  .MFI-header,
+  .MFI-header.scrolled {
+    padding: 12px 5%;
+    background: rgba(255,255,255,0.97);
+    border-bottom: 1px solid rgba(16,43,64,0.08);
+    backdrop-filter: blur(18px);
+  }
+
+  .MFI-logo img {
+    width: 135px;
+    height: 52px;
+  }
+
+  .MFI-navigation {
+    display: none;
+  }
+
+  .MFI-header-actions {
+    margin-left: auto;
+    gap: 10px;
+  }
+
+  .MFI-phone {
+    width: 39px;
+    height: 39px;
+    color: var(--MFI-navy);
+    border-color: rgba(16,43,64,0.2);
+  }
+
+  .MFI-enquiry-btn {
+    display: none;
+  }
+
+  .MFI-mobile-toggle {
+    display: flex;
+    flex-shrink: 0;
+  }
+
+  .MFI-mobile-menu {
+    display: block;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .MFI-logo img {
+    width: 115px;
+  }
+
+  .MFI-header-container {
+    gap: 10px;
+  }
+
+  .MFI-mobile-toggle {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* ACCESSIBILITY */
+
+.MFI-header a:focus-visible,
+.MFI-header button:focus-visible {
+  outline: 2px solid var(--MFI-gold);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .MFI-header *,
+  .MFI-header *::before,
+  .MFI-header *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.MFI-header {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+  padding: 20px 5% !important;
+  background: #102b40 !important;
+}
+
+.MFI-navigation {
+  display: flex !important;
+}
+
+.MFI-nav-link {
+  color: white !important;
+}
+
+.MFI-logo img {
+  width: 160px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.MFI-enquiry-btn {
+  background: #c9a66b !important;
+  color: #102b40 !important;
+}
