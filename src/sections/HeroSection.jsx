@@ -647,13 +647,13 @@ function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <span className="hero-brand-name">MFI.</span>
-          <span>FURNISHING & INTERIORS</span>
+          {/* <span className="hero-brand-name">MFI.</span>
+          <span>FURNISHING & INTERIORS</span> */}
         </motion.div>
 
-        <div className="hero-top-caption">
+        {/* <div className="hero-top-caption">
           CURATED LIVING · THOUGHTFUL DETAILS
-        </div>
+        </div> */}
 
         <a href="#contact" className="hero-top-contact">
           LET'S TALK <ArrowUpRight size={15} />
