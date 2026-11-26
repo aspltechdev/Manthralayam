@@ -389,3 +389,222 @@
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* =========================================
+   MOBILE MENU - PREMIUM EDITORIAL STYLE
+========================================= */
+
+.MFI-mobile-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  color: var(--MFI-navy);
+  background: var(--MFI-gold);
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.MFI-mobile-toggle.active {
+  color: white;
+  background: var(--MFI-navy);
+}
+
+.MFI-mobile-toggle span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.MFI-mobile-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  max-height: calc(100dvh - 65px);
+  overflow-y: auto;
+  overflow-x: hidden;
+  background: #ffffff;
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.12);
+  overscroll-behavior: contain;
+}
+
+.MFI-mobile-menu nav {
+  padding: 22px 7% 30px;
+}
+
+.MFI-mobile-menu-heading {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  color: #999;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.MFI-mobile-menu nav > a {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: var(--MFI-navy);
+  border-bottom: 1px solid #ece8e0;
+  text-decoration: none;
+  transition: color 0.3s ease, padding 0.3s ease;
+}
+
+.MFI-mobile-menu nav > a:hover {
+  padding-left: 8px;
+  color: var(--MFI-gold);
+}
+
+.MFI-mobile-number {
+  width: 25px;
+  color: var(--MFI-gold);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.MFI-mobile-link-name {
+  flex: 1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.MFI-mobile-menu nav > a svg {
+  flex-shrink: 0;
+}
+
+/* MOBILE ENQUIRY */
+
+.MFI-mobile-enquiry {
+  width: 100%;
+  min-height: 56px;
+  margin-top: 24px;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  background: var(--MFI-navy);
+  border: none;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: background 0.3s ease;
+}
+
+.MFI-mobile-enquiry:hover {
+  background: var(--MFI-gold);
+}
+
+/* MOBILE FOOTER */
+
+.MFI-mobile-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 24px;
+  color: #999;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.MFI-mobile-footer a {
+  color: var(--MFI-navy);
+  font-size: 11px;
+  letter-spacing: 0;
+  text-decoration: none;
+}
+
+/* MOBILE HEADER */
+
+@media (max-width: 768px) {
+  .MFI-header,
+  .MFI-header.scrolled {
+    padding: 11px 5%;
+    background: rgba(255, 255, 255, 0.97);
+    border-bottom: 1px solid rgba(16, 43, 64, 0.08);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+
+  .MFI-header-container {
+    gap: 12px;
+  }
+
+  .MFI-logo img {
+    width: 130px;
+    height: 50px;
+  }
+
+  .MFI-navigation {
+    display: none;
+  }
+
+  .MFI-header-actions {
+    margin-left: auto;
+    gap: 9px;
+  }
+
+  .MFI-phone {
+    width: 39px;
+    height: 39px;
+    color: var(--MFI-navy);
+    border-color: rgba(16, 43, 64, 0.2);
+  }
+
+  .MFI-enquiry-btn {
+    display: none;
+  }
+
+  .MFI-mobile-toggle {
+    display: flex;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+  .MFI-logo img {
+    width: 112px;
+  }
+
+  .MFI-header-container {
+    gap: 9px;
+  }
+
+  .MFI-mobile-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .MFI-phone {
+    width: 37px;
+    height: 37px;
+  }
+
+  .MFI-mobile-menu nav {
+    padding-right: 6%;
+    padding-left: 6%;
+  }
+
+  .MFI-mobile-link-name {
+    font-size: 15px;
+  }
+}
