@@ -119,8 +119,8 @@ Message: ${form.message}
                 <span>
                   <small>VISIT OUR SHOWROOM</small>
                   <strong>
-                    No. 151, Thiruvalluvar Salai,
-                    Kosapalayam, Puducherry – 605013
+                    No.4, 45ft road park opposite ,Valluvar Salai,
+                    , Puducherry – 605011
                   </strong>
                 </span>
               </div>

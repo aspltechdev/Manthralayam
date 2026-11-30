@@ -131,8 +131,8 @@ function Footer() {
           >
             <span className="footer-contact-icon">⌖</span>
             <span>
-              No. 151, Thiruvalluvar Salai,
-              Kosapalayam, Puducherry – 605013
+              No.4, 45ft road park opposite ,Valluvar Salai,
+                    , Puducherry – 605011
             </span>
           </a>
 
